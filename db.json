@@ -1,0 +1,192 @@
+{
+  "orders": [
+    {
+      "id": "JW-2401",
+      "subcontractor": "Sri Lakshmi Engineering",
+      "item": "MS Bracket 40mm",
+      "process": "CNC Machining",
+      "totalQty": 1200,
+      "dispatchedQty": 900,
+      "acceptedQty": 720,
+      "rejectedQty": 30,
+      "reworkQty": 140,
+      "scrapQty": 10,
+      "pendingQty": 300,
+      "ratePerPiece": 18.5,
+      "expectedReturnDate": "2026-11-25",
+      "status": "Partially Returned",
+      "history": [
+        {
+          "type": "Dispatch",
+          "date": "2026-11-10",
+          "quantities": 500,
+          "challanNo": "DC-1041"
+        },
+        {
+          "type": "Dispatch",
+          "date": "2026-11-15",
+          "quantities": 400,
+          "challanNo": "DC-1058"
+        },
+        {
+          "type": "Return",
+          "date": "2026-11-22",
+          "quantities": 700,
+          "accepted": 620,
+          "rejected": 30,
+          "rework": 40,
+          "scrap": 10
+        },
+        {
+          "type": "Return",
+          "date": "2026-11-30",
+          "quantities": 200,
+          "accepted": 100,
+          "rejected": 0,
+          "rework": 100,
+          "scrap": 0
+        }
+      ]
+    },
+    {
+      "id": "JW-2402",
+      "subcontractor": "Kumar Heat Treatment",
+      "item": "Drive Shaft 22mm",
+      "process": "Heat Treatment",
+      "totalQty": 800,
+      "dispatchedQty": 800,
+      "acceptedQty": 500,
+      "rejectedQty": 20,
+      "reworkQty": 0,
+      "scrapQty": 10,
+      "pendingQty": 270,
+      "ratePerPiece": 32,
+      "expectedReturnDate": "2026-12-04",
+      "status": "Partially Returned",
+      "history": [
+        {
+          "type": "Dispatch",
+          "date": "2026-11-18",
+          "quantities": 800,
+          "challanNo": "DC-1080"
+        },
+        {
+          "type": "Return",
+          "date": "2026-11-26",
+          "quantities": 530,
+          "accepted": 500,
+          "rejected": 20,
+          "rework": 0,
+          "scrap": 10
+        }
+      ]
+    },
+    {
+      "id": "JW-2403",
+      "subcontractor": "A1 Surface Coaters",
+      "item": "Panel Cover P2",
+      "process": "Powder Coating",
+      "totalQty": 600,
+      "dispatchedQty": 600,
+      "acceptedQty": 0,
+      "rejectedQty": 0,
+      "reworkQty": 0,
+      "scrapQty": 0,
+      "pendingQty": 600,
+      "ratePerPiece": 14,
+      "expectedReturnDate": "2026-11-28",
+      "status": "In Process",
+      "history": [
+        {
+          "type": "Dispatch",
+          "date": "2026-11-20",
+          "quantities": 600,
+          "challanNo": "DC-1094"
+        }
+      ]
+    },
+    {
+      "id": "JW-2404",
+      "subcontractor": "Sri Lakshmi Engineering",
+      "item": "Mounting Plate",
+      "process": "Drilling",
+      "totalQty": 450,
+      "dispatchedQty": 200,
+      "acceptedQty": 100,
+      "rejectedQty": 0,
+      "reworkQty": 0,
+      "scrapQty": 0,
+      "pendingQty": 350,
+      "ratePerPiece": 9.5,
+      "expectedReturnDate": "2026-12-08",
+      "status": "Partially Returned",
+      "history": [
+        {
+          "type": "Dispatch",
+          "date": "2026-11-27",
+          "quantities": 200,
+          "challanNo": "DC-1112"
+        },
+        {
+          "type": "Return",
+          "date": "2026-11-30",
+          "quantities": 100,
+          "accepted": 100,
+          "rejected": 0,
+          "rework": 0,
+          "scrap": 0
+        }
+      ]
+    },
+    {
+      "id": "JW-2405",
+      "subcontractor": "Precision Tools Co.",
+      "item": "Spacer Ring 12mm",
+      "process": "Grinding",
+      "totalQty": 1000,
+      "dispatchedQty": 0,
+      "acceptedQty": 0,
+      "rejectedQty": 0,
+      "reworkQty": 0,
+      "scrapQty": 0,
+      "pendingQty": 0,
+      "ratePerPiece": 7,
+      "expectedReturnDate": "2026-12-15",
+      "status": "Open",
+      "history": []
+    },
+    {
+      "id": "JW-2406",
+      "subcontractor": "Kumar Heat Treatment",
+      "item": "Gear Blank G8",
+      "process": "Annealing",
+      "totalQty": 350,
+      "dispatchedQty": 350,
+      "acceptedQty": 350,
+      "rejectedQty": 0,
+      "reworkQty": 0,
+      "scrapQty": 0,
+      "pendingQty": 0,
+      "ratePerPiece": 24,
+      "expectedReturnDate": "2026-11-29",
+      "status": "Closed",
+      "history": [
+        {
+          "type": "Dispatch",
+          "date": "2026-11-12",
+          "quantities": 350,
+          "challanNo": "DC-1048"
+        },
+        {
+          "type": "Return",
+          "date": "2026-11-24",
+          "quantities": 350,
+          "accepted": 350,
+          "rejected": 0,
+          "rework": 0,
+          "scrap": 0
+        }
+      ]
+    }
+  ]
+}
